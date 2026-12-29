@@ -22,6 +22,7 @@ A modern, responsive personal portfolio showcasing my technical skills and hands
 HTML5 · CSS3 · JavaScript
 
 ## 📂 Featured Projects
+- [CassetteDrop](https://cassettedrop.vercel.app) — cross-platform file-sharing public beta; device reliability testing ongoing ([source](https://github.com/bsgautam/cassettedrop))
 - Linux and Android System Setup
 - Personal Media Server (Jellyfin & Tailscale)
 - Arduino Line-Following Robot (Design Concept)
