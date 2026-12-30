@@ -23,6 +23,7 @@ HTML5 · CSS3 · JavaScript
 
 ## 📂 Featured Projects
 - [CassetteDrop](https://cassettedrop.vercel.app) — cross-platform file-sharing public beta; device reliability testing ongoing ([source](https://github.com/bsgautam/cassettedrop))
+- [AKTU Exam Desk 2027](https://aktu-exam-desk-2027.devs.surf/) — AI-assisted, bilingual revision website with 438 answers and 309 English/Hinglish word meanings; independent study resource, not an official AKTU publication.
 - Linux and Android System Setup
 - Personal Media Server (Jellyfin & Tailscale)
 - Arduino Line-Following Robot (Design Concept)
